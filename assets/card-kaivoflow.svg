@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="180" viewBox="0 0 440 180" role="img" aria-label="KaivoFlow: Sovereign, serverless, mobile-first visual automation engine for Android.">
+  <defs>
+    <linearGradient id="p" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7efdc"/><stop offset="1" stop-color="#e6d4ac"/>
+    </linearGradient>
+    <filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="11"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 .35  0 0 0 0 .24  0 0 0 0 .12  0 0 0 .14 0"/>
+      <feComposite in2="SourceGraphic" operator="in"/></filter>
+    <style>
+      .t { font: italic bold 24px Georgia, 'Times New Roman', serif; fill: #3b2a1e; }
+      .n { font: 11px Georgia, serif; letter-spacing: 3px; fill: #7a5232; }
+      .d { font: 14px Georgia, 'Times New Roman', serif; fill: #4a3626; }
+      .l { font: bold 11px 'Courier New', monospace; letter-spacing: 2px; fill: #7a5232; }
+      .s { font: bold 13px Georgia, serif; letter-spacing: 2px; fill: #7b2d26; }
+      .stamp { transform-origin: 372px 46px; animation: thump 9s 1.5s infinite; opacity: 0; }
+      @keyframes thump { 0% { opacity: 0; transform: rotate(12deg) scale(1.7) } 6% { opacity: .82; transform: rotate(12deg) scale(1) } 90% { opacity: .82; transform: rotate(12deg) scale(1) } 100% { opacity: 0; transform: rotate(12deg) scale(1) } }
+      .card { animation: rise .9s ease-out both; }
+      @keyframes rise { from { opacity: 0; transform: translateY(6px) } to { opacity: 1; transform: none } }
+    </style>
+  </defs>
+  <g class="card">
+    <rect x="1" y="1" width="438" height="178" rx="4" fill="url(#p)" stroke="#3b2a1e" stroke-width="1.6"/>
+    <rect x="1" y="1" width="438" height="178" rx="4" fill="#fff" filter="url(#g)"/>
+    <rect x="8" y="8" width="424" height="164" rx="2" fill="none" stroke="#7a5232" stroke-width=".7" stroke-dasharray="4 3"/>
+    <text x="28" y="38" class="n">CATALOGUE  No. II</text>
+    <text x="28" y="70" class="t">KaivoFlow</text>
+    <line x1="28" y1="82" x2="300" y2="82" stroke="#3b2a1e" stroke-width=".8"/>
+    <text x="28" y="100" class="d">Sovereign, serverless, mobile-first visual</text>
+    <text x="28" y="118" class="d">automation engine for Android.</text>
+    <text x="28" y="160" class="l">❦ KOTLIN · ANDROID</text>
+    <g class="stamp">
+      <circle cx="372" cy="46" r="34" fill="none" stroke="#7b2d26" stroke-width="2.5"/>
+      <circle cx="372" cy="46" r="28" fill="none" stroke="#7b2d26" stroke-width=".8"/>
+      <text x="372" y="51" text-anchor="middle" class="s">AUTO</text>
+    </g>
+  </g>
+</svg>

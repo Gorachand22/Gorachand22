@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="40" viewBox="0 0 900 40" role="img" aria-label="ornamental divider">
+  <defs><linearGradient id="fade" x1="0" x2="1">
+    <stop offset="0" stop-color="#7a5232" stop-opacity="0"/><stop offset=".5" stop-color="#7a5232"/><stop offset="1" stop-color="#7a5232" stop-opacity="0"/>
+  </linearGradient>
+  <style>.gem { transform-origin: 450px 20px; animation: turn 8s ease-in-out infinite; } @keyframes turn { 50% { transform: rotate(180deg) } }</style></defs>
+  <line x1="60" y1="20" x2="410" y2="20" stroke="url(#fade)" stroke-width="1.4"/>
+  <line x1="490" y1="20" x2="840" y2="20" stroke="url(#fade)" stroke-width="1.4"/>
+  <path d="M410 20 q12 -10 24 0 q-12 10 -24 0 M490 20 q-12 -10 -24 0 q12 10 24 0" fill="none" stroke="#7a5232" stroke-width="1.2"/>
+  <g class="gem"><path d="M450 9 l9 11 -9 11 -9 -11z" fill="#7b2d26"/><circle cx="450" cy="20" r="2.5" fill="#f4ecd8"/></g>
+</svg>

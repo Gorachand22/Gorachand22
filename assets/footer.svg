@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="120" viewBox="0 0 900 120" role="img" aria-label="Fin. Thanks for reading the Chronicle.">
+  <defs>
+    <linearGradient id="p" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7efdc"/><stop offset="1" stop-color="#e6d4ac"/>
+    </linearGradient>
+    <filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="11"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 .35  0 0 0 0 .24  0 0 0 0 .12  0 0 0 .14 0"/>
+      <feComposite in2="SourceGraphic" operator="in"/></filter>
+    <style>
+      .f { font: italic 34px Georgia, 'Times New Roman', serif; fill: #3b2a1e; }
+      .m { font: 12px Georgia, serif; letter-spacing: 3px; fill: #7a5232; }
+      .reel { transform-origin: 70px 60px; animation: spin 6s linear infinite; }
+      .reel2 { transform-origin: 830px 60px; animation: spin 6s linear infinite; }
+      @keyframes spin { to { transform: rotate(360deg) } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="898" height="118" rx="4" fill="url(#p)" stroke="#3b2a1e" stroke-width="1.6"/>
+  <rect x="1" y="1" width="898" height="118" rx="4" fill="#fff" filter="url(#g)"/>
+  <g class="reel" fill="none" stroke="#7a5232" stroke-width="2"><circle cx="70" cy="60" r="30"/><circle cx="70" cy="60" r="5" fill="#7a5232"/>
+    <circle cx="70" cy="40" r="7"/><circle cx="87" cy="70" r="7"/><circle cx="53" cy="70" r="7"/></g>
+  <g class="reel2" fill="none" stroke="#7a5232" stroke-width="2"><circle cx="830" cy="60" r="30"/><circle cx="830" cy="60" r="5" fill="#7a5232"/>
+    <circle cx="830" cy="40" r="7"/><circle cx="847" cy="70" r="7"/><circle cx="813" cy="70" r="7"/></g>
+  <text x="450" y="58" text-anchor="middle" class="f">~ Fin ~</text>
+  <text x="450" y="88" text-anchor="middle" class="m">THANK YOU FOR READING THE CHRONICLE · COME BACK FOR THE NEXT EDITION</text>
+</svg>
