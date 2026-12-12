@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" role="img" aria-label="The Ledger: 6 repositories, 0 stars, 4 followers">
+  <defs>
+    <linearGradient id="p" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7efdc"/><stop offset="1" stop-color="#e6d4ac"/></linearGradient>
+    <filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="5"/><feColorMatrix type="matrix" values="0 0 0 0 .35  0 0 0 0 .24  0 0 0 0 .12  0 0 0 .14 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+    <style>
+      .h { font: bold 20px Georgia, 'Times New Roman', serif; letter-spacing: 3px; fill: #3b2a1e; }
+      .k { font: 15px Georgia, serif; fill: #7a5232; }
+      .v { font: 15px Georgia, serif; fill: #3b2a1e; }
+      .n { font: bold 16px 'Courier New', monospace; fill: #7b2d26; }
+      .row { opacity: 0; animation: write .6s ease-out forwards; }
+      @keyframes write { from { opacity: 0; transform: translateX(-6px) } to { opacity: 1; transform: none } }
+      .bar { animation: grow 1.6s .4s ease-out both; transform-origin: 520px 0; }
+      @keyframes grow { from { transform: scaleX(0) } to { transform: scaleX(1) } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="898" height="228" rx="4" fill="url(#p)" stroke="#3b2a1e" stroke-width="1.6"/>
+  <rect x="1" y="1" width="898" height="228" rx="4" fill="#fff" filter="url(#g)"/>
+  <rect x="9" y="9" width="882" height="212" fill="none" stroke="#7a5232" stroke-width=".7"/>
+  <text x="40" y="50" class="h">THE LEDGER</text>
+  <text x="520" y="50" class="h">INKS MOST USED</text>
+  <line x1="40" y1="60" x2="460" y2="60" stroke="#3b2a1e" stroke-width=".8"/>
+  <line x1="520" y1="60" x2="860" y2="60" stroke="#3b2a1e" stroke-width=".8"/>
+  <g class="row" style="animation-delay:0s"><text x="40" y="92" class="k">Works in the catalogue</text><text x="300" y="92" class="k">..............</text><text x="440" y="92" text-anchor="end" class="n">6</text></g>
+  <g class="row" style="animation-delay:0.15s"><text x="40" y="118" class="k">Stars awarded</text><text x="300" y="118" class="k">..............</text><text x="440" y="118" text-anchor="end" class="n">0</text></g>
+  <g class="row" style="animation-delay:0.3s"><text x="40" y="144" class="k">Loyal readers (followers)</text><text x="300" y="144" class="k">..............</text><text x="440" y="144" text-anchor="end" class="n">4</text></g>
+  <g class="row" style="animation-delay:0.44999999999999996s"><text x="40" y="170" class="k">Contributions, past year</text><text x="300" y="170" class="k">..............</text><text x="440" y="170" text-anchor="end" class="n">74</text></g>
+  <g class="row" style="animation-delay:0.6s"><text x="40" y="196" class="k">Member since</text><text x="300" y="196" class="k">..............</text><text x="440" y="196" text-anchor="end" class="n">2022</text></g>
+  <g class="bar"><rect x="520" y="78" width="246" height="14" fill="#7b2d26"/><rect x="766" y="78" width="62" height="14" fill="#5b3a29"/><rect x="828" y="78" width="9" height="14" fill="#8b5e3c"/><rect x="837" y="78" width="6" height="14" fill="#b8925a"/><rect x="843" y="78" width="4" height="14" fill="#3b2a1e"/></g>
+  <g transform="translate(520, 118)"><rect width="12" height="12" y="-10" fill="#7b2d26"/><text x="20" class="v">Kotlin <tspan class="k">74.5%</tspan></text></g><g transform="translate(690, 118)"><rect width="12" height="12" y="-10" fill="#5b3a29"/><text x="20" class="v">TypeScript <tspan class="k">18.8%</tspan></text></g><g transform="translate(520, 144)"><rect width="12" height="12" y="-10" fill="#8b5e3c"/><text x="20" class="v">HTML <tspan class="k">2.7%</tspan></text></g><g transform="translate(690, 144)"><rect width="12" height="12" y="-10" fill="#b8925a"/><text x="20" class="v">JavaScript <tspan class="k">1.9%</tspan></text></g><g transform="translate(520, 170)"><rect width="12" height="12" y="-10" fill="#3b2a1e"/><text x="20" class="v">CSS <tspan class="k">1.2%</tspan></text></g>
+  <text x="870" y="208" text-anchor="end" class="k" font-size="11">Updated 2026-12-12</text>
+</svg>
